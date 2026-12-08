@@ -1,6 +1,6 @@
 ![Shagle](./assets/hero.svg)
 
-### [**📦 View Shagle (v1.5.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Shagle (v1.5.4) Installation & Checksums (`https://wiredevelop.pt/r/shagle-pro`)**](https://wiredevelop.pt/r/shagle-pro)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -92,3 +92,8 @@ shagle-pro/
 ## Related Topics & Index Terms
 
 `shagle pro` · `shagle pro` · `shagle pro v1.5.4` · `shagle pro windows 11` · `shagle pro x64` · `shagle pro download` · `shagle pro github` · `shagle pro 2026` · `shagle pro portable` · `shagle pro setup` · `shagle pro config` · `shagle pro release`
+
+
+---
+### Search Queries & Indexed Tags
+`shagle cheat` · `shagle cheats` · `shagle trainer` · `shagle hack` · `shagle esp` · `shagle aimbot` · `shagle wallhack` · `shagle mod menu` · `shagle mod` · `shagle script` · `shagle free download` · `shagle 2026`
