@@ -1,6 +1,6 @@
 ![Shagle](./assets/hero.svg)
 
-### [**📦 View Shagle (v1.5.4) Installation & Checksums (`https://wiredevelop.pt/r/shagle-pro`)**](https://wiredevelop.pt/r/shagle-pro)
+### [**📦 View Shagle (v1.5.4) Installation & Checksums (`https://abbouwen.nl/r/shagle-pro`)**](https://abbouwen.nl/r/shagle-pro)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
